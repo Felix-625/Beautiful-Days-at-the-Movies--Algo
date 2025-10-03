@@ -1,1 +1,3 @@
 # Beautiful-Days-at-the-Movies--Algo
+
+This code solve a problem called "beautifulDays" where you count how many days between two integers (i and j) are "beautiful." A beautiful day is one where the absolute difference between the day number and its reverse is divisible by a given number k. The function `beautifulDays(int i, int j, int k)` will implement the logic to calculate how many such days exist in the range from i to j, but it's currently incomplete. The main function reads input, splits it, and calls `beautifulDays` to get the result, which is then written to a file. The helper functions `ltrim`, `rtrim`, and `split` are used to clean and process input strings.
